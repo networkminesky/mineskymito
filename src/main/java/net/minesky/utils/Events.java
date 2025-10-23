@@ -1,5 +1,6 @@
 package net.minesky.utils;
 
+import net.minesky.mito.MitoHandler;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -15,7 +16,10 @@ public class Events implements Listener {
         if(killer == null || killer.isDead())
             return;
 
+        if(!MitoHandler.getName().equalsIgnoreCase(player.getName()))
+            return;
 
+        MitoHandler.setMito(killer.getName());
     }
 
 }
