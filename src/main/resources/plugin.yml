@@ -1,0 +1,9 @@
+name: mineskymito
+version: '1.0.0-RELEASE'
+author: Drawn
+main: net.minesky.MineSkyMito
+api-version: '1.21'
+
+commands:
+  mito:
+    description: "Main command for handling the server's current 'Mito'"
