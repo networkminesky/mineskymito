@@ -1,8 +1,9 @@
 name: mineskymito
-version: '1.0.0-RELEASE'
+version: '1.0.1-RELEASE'
 author: Drawn
 main: net.minesky.MineSkyMito
 api-version: '1.21'
+folia-supported: true
 
 commands:
   mito:
